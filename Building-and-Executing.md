@@ -13,5 +13,5 @@ Now you should be able to build this solution.
 ## Executing
 The solution consists of one single project that contains:
 * implementation of a basic *DocuWare Platform* client
-* *Program.cs* which is the place where you can try to use the client implementation in order to get an idea how you can work with the .NET Client for the *DocuWare Platform*
+* *Program.cs* which is the place where you can try to use the client implementation in order to get an idea how you can work with the .NET Client for the *DocuWare Platform*  
 This is also the place where you have to define which *DocuWare* system to use when running the examples. 
