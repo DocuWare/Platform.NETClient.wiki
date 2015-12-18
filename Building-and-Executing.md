@@ -5,10 +5,9 @@
  But most examples will also run with *DocuWare 6.5* or higher.
 
 ## Getting the code
-1. Clone this repo: `git clone https://github.com/DocuWare/DocuWarePlatform.NETClient.git`
-1. Open *src/Samples.sln* in *Visual Studio*
+Clone this repo: `git clone https://github.com/DocuWare/DocuWarePlatform.NETClient.git`  
 
-Now you should be able to build this solution.
+At this point, you can build and run inside Visual Studio. A solution file is located at *.\src\Samples.sln*
 
 ## Executing
 The solution consists of one single project that contains:
